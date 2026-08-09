@@ -1,0 +1,551 @@
+/* ==========================================
+                ABOUT PAGE
+========================================== */
+
+.about-page{
+
+    padding: 50px 0 80px;
+
+    background: #fff;
+
+}
+
+
+/* ==========================================
+                BREADCRUMB
+========================================== */
+
+.about-breadcrumb{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 55px;
+
+    font-size: 14px;
+
+    color: #777;
+
+}
+
+.about-breadcrumb a{
+
+    color: #777;
+
+}
+
+.about-breadcrumb span:last-child{
+
+    color: #000;
+
+}
+
+
+/* ==========================================
+                OUR STORY
+========================================== */
+
+.our-story{
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 80px;
+
+}
+
+.story-content{
+
+    width: 48%;
+
+    padding-right: 50px;
+
+}
+
+.story-content h1{
+
+    font-size: 42px;
+
+    font-weight: 600;
+
+    margin-bottom: 30px;
+
+}
+
+.story-content p{
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    color: #333;
+
+    margin-bottom: 20px;
+
+}
+
+.story-image{
+
+    width: 52%;
+
+}
+
+.story-image img{
+
+    width: 100%;
+
+    height: 430px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+/* ==========================================
+                STATISTICS
+========================================== */
+
+.about-stats{
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    margin-bottom: 80px;
+
+    border: 1px solid #ddd;
+
+}
+
+.stat-box{
+
+    min-height: 150px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    border-right: 1px solid #ddd;
+
+}
+
+.stat-box:last-child{
+
+    border-right: none;
+
+}
+
+.stat-box.active-stat{
+
+    background: #DB4444;
+
+    color: #fff;
+
+}
+
+.stat-icon{
+
+    width: 45px;
+
+    height: 45px;
+
+    background: #000;
+
+    color: #fff;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 10px;
+
+}
+
+.active-stat .stat-icon{
+
+    background: #fff;
+
+    color: #DB4444;
+
+}
+
+.stat-box h3{
+
+    font-size: 22px;
+
+    margin-bottom: 5px;
+
+}
+
+.stat-box p{
+
+    font-size: 12px;
+
+    color: #555;
+
+}
+
+.active-stat p{
+
+    color: #fff;
+
+}
+
+
+/* ==========================================
+                TEAM
+========================================== */
+
+.team-section{
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-bottom: 90px;
+
+}
+
+.team-card{
+
+    overflow: hidden;
+
+}
+
+.team-image{
+
+    width: 100%;
+
+    height: 360px;
+
+    background: #f5f5f5;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-end;
+
+}
+
+.team-image img{
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+}
+
+.team-card h3{
+
+    font-size: 22px;
+
+    font-weight: 500;
+
+    margin-top: 15px;
+
+    margin-bottom: 5px;
+
+}
+
+.team-card p{
+
+    font-size: 14px;
+
+    color: #555;
+
+    margin-bottom: 12px;
+
+}
+
+.team-social{
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+.team-social a{
+
+    color: #000;
+
+    font-size: 16px;
+
+    transition: .3s;
+
+}
+
+.team-social a:hover{
+
+    color: #DB4444;
+
+}
+/* ==========================================
+            TEAM SOCIAL ICONS
+========================================== */
+
+.team-social{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 10px;
+
+}
+
+.team-social a{
+
+    color: #000;
+
+    font-size: 16px;
+
+    text-decoration: none;
+
+    transition: .3s;
+
+}
+
+.team-social a:hover{
+
+    color: #DB4444;
+
+}
+
+
+/* ==========================================
+            TEAM SLIDER DOTS
+========================================== */
+
+.team-dots{
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: -55px;
+
+    margin-bottom: 90px;
+
+}
+
+.team-dots span{
+
+    width: 10px;
+
+    height: 10px;
+
+    background: #cfcfcf;
+
+    border-radius: 50%;
+
+    display: block;
+
+}
+
+.team-dots span.active{
+
+    width: 10px;
+
+    height: 10px;
+
+    background: #DB4444;
+
+    border: 2px solid #DB4444;
+
+}
+
+
+/* ==========================================
+                SERVICES
+========================================== */
+
+.about-services{
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 80px;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+}
+
+.service-item{
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+.service-icon{
+
+    width: 55px;
+
+    height: 55px;
+
+    background: #000;
+
+    color: #fff;
+
+    border: 8px solid #ddd;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+.service-icon i{
+
+    font-size: 18px;
+
+}
+
+.service-item h3{
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+}
+
+.service-item p{
+
+    font-size: 11px;
+
+    color: #555;
+
+}
+
+
+/* ==========================================
+                RESPONSIVE
+========================================== */
+
+@media (max-width: 992px){
+
+    .our-story{
+
+        flex-direction: column;
+
+        gap: 40px;
+
+    }
+
+    .story-content,
+    .story-image{
+
+        width: 100%;
+
+        padding-right: 0;
+
+    }
+
+    .about-stats{
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .team-section{
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 600px){
+
+    .about-page{
+
+        padding: 30px 20px 60px;
+
+    }
+
+    .story-content h1{
+
+        font-size: 32px;
+
+    }
+
+    .story-image img{
+
+        height: 300px;
+
+    }
+
+    .about-stats{
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .stat-box{
+
+        border-right: none;
+
+        border-bottom: 1px solid #ddd;
+
+    }
+
+    .team-section{
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .about-services{
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+    }
+
+}

@@ -1,0 +1,271 @@
+/* ==========================
+        CHECKOUT
+========================== */
+
+.checkout{
+
+    padding:80px 0;
+
+}
+
+/* Breadcrumb */
+
+.breadcrumb{
+
+    margin-bottom:60px;
+
+    font-size:14px;
+
+    color:#777;
+
+}
+
+.breadcrumb span{
+
+    margin:0 8px;
+
+}
+
+.breadcrumb strong{
+
+    color:#000;
+
+}
+
+/* Layout */
+
+.checkout-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:120px;
+
+}
+
+/* Billing */
+
+.billing{
+
+    flex:1;
+
+}
+
+.billing h2{
+
+    font-size:36px;
+
+    margin-bottom:40px;
+
+    font-weight:500;
+
+}
+
+.billing form{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.billing label{
+
+    margin-bottom:10px;
+
+    color:#777;
+
+    font-size:15px;
+
+}
+
+.billing input[type="text"],
+.billing input[type="email"]{
+
+    width:100%;
+
+    height:50px;
+
+    background:#F5F5F5;
+
+    border:none;
+
+    margin-bottom:25px;
+
+    padding:0 18px;
+
+    border-radius:4px;
+
+}
+
+/* Checkbox */
+
+.save-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-top:10px;
+
+}
+
+.save-info input{
+
+    accent-color:#DB4444;
+
+}
+
+/* Right Side */
+
+.order-summary{
+
+    width:430px;
+
+}
+
+/* Products */
+
+.product-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.product-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.product-left img{
+
+    width:55px;
+
+}
+
+/* Totals */
+
+.total-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:16px 0;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+/* Payment */
+
+.payment-option{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:30px 0;
+
+}
+
+.payment-option label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+}
+
+.payment-option img{
+
+    width:180px;
+
+}
+
+/* Coupon */
+
+.coupon{
+
+    display:flex;
+
+    gap:16px;
+
+    margin-top:20px;
+
+}
+
+.coupon input{
+
+    flex:1;
+
+    height:56px;
+
+    border:1px solid #999;
+
+    padding:0 15px;
+
+}
+
+.coupon button{
+
+    width:180px;
+
+    background:#DB4444;
+
+    color:#fff;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+/* Place Order */
+
+.place-order{
+
+    margin-top:30px;
+
+    width:220px;
+
+    height:56px;
+
+    background:#DB4444;
+
+    color:#fff;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:4px;
+
+}
+
+.place-order:hover,
+.coupon button:hover{
+
+    background:#c63636;
+
+}

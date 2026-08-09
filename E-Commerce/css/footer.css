@@ -1,0 +1,274 @@
+/* ==========================================
+                FOOTER
+========================================== */
+
+footer{
+
+    background: #000;
+
+    color: #fff;
+
+    padding-top: 80px;
+
+}
+
+
+/* ==========================================
+            FOOTER GRID
+========================================== */
+
+.footer-container{
+
+    display: grid;
+
+    grid-template-columns: repeat(5,1fr);
+
+    gap: 40px;
+
+}
+
+
+/* ==========================================
+            FOOTER HEADINGS
+========================================== */
+
+.footer-box h2{
+
+    font-size: 24px;
+
+    margin-bottom: 25px;
+
+}
+
+.footer-box h3{
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+.footer-box h4{
+
+    font-size: 18px;
+
+    margin-bottom: 18px;
+
+}
+
+.footer-box p{
+
+    color: #ccc;
+
+    font-size: 15px;
+
+    line-height: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* ==========================================
+            FOOTER LINKS
+========================================== */
+
+.footer-box ul{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+.footer-box ul li a{
+
+    color: #ccc;
+
+    transition: .3s;
+
+}
+
+.footer-box ul li a:hover{
+
+    color: #DB4444;
+
+}
+
+
+/* ==========================================
+            SUBSCRIBE
+========================================== */
+
+.subscribe-form{
+
+    margin-top: 20px;
+
+    border: 1px solid #fff;
+
+    border-radius: 4px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 12px 15px;
+
+}
+
+.subscribe-form input{
+
+    background: transparent;
+
+    color: #fff;
+
+    width: 100%;
+
+}
+
+.subscribe-form input::placeholder{
+
+    color: #bbb;
+
+}
+
+.subscribe-form button{
+
+    color: #fff;
+
+    font-size: 18px;
+
+}
+
+
+/* ==========================================
+            APP IMAGES
+========================================== */
+
+/* Download App Layout */
+
+/* ==========================================
+            DOWNLOAD APP
+========================================== */
+
+.download-text{
+
+    color:#888;
+
+    font-size:12px;
+
+    margin-top:8px;
+
+    margin-bottom:15px;
+
+}
+
+.download-app{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.qr-code{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.store-buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.store-buttons img{
+    width: 110px;
+    display: block;
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+.social-icons a{
+
+    color:#fff;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    color:#DB4444;
+
+}
+
+/* ==========================================
+            SOCIAL ICONS
+========================================== */
+
+.social-icons{
+
+    display: flex;
+
+    gap: 18px;
+
+    margin-top: 20px;
+
+}
+
+.social-icons a{
+
+    font-size: 22px;
+
+    transition: .3s;
+
+}
+
+.social-icons a:hover{
+
+    color: #DB4444;
+
+}
+
+
+/* ==========================================
+            COPYRIGHT
+========================================== */
+
+.copyright{
+
+    border-top: 1px solid rgba(255,255,255,.1);
+
+    margin-top: 60px;
+
+    padding: 20px 0;
+
+    text-align: center;
+
+}
+
+.copyright p{
+
+    color: #777;
+
+    font-size: 16px;
+
+    white-space: nowrap;
+
+    margin: 0;
+
+}

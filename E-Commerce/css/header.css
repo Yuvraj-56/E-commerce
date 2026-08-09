@@ -1,0 +1,351 @@
+/* ==========================================
+                TOP BAR
+========================================== */
+
+.top-bar{
+    background: #000;
+    color: #fff;
+    height: 48px;
+}
+
+.top-bar .container{
+    height: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sale-text{
+    flex: 1;
+    text-align: center;
+}
+
+.sale-text p{
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.sale-text a{
+    font-weight: 600;
+    text-decoration: underline;
+    margin-left: 10px;
+}
+
+.language select{
+    background: transparent;
+    color: #fff;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.language option{
+    color: #000;
+}
+
+
+
+/* ==========================================
+                HEADER
+========================================== */
+
+header{
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+
+/* ==========================================
+                NAVBAR
+========================================== */
+
+.navbar{
+    height: 94px;
+}
+
+.navbar .container{
+
+    height: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+
+/* ==========================================
+                LOGO
+========================================== */
+
+.logo h2{
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* ==========================================
+            NAVIGATION MENU
+========================================== */
+
+.nav-links{
+
+    display: flex;
+
+    gap: 48px;
+
+}
+
+.nav-links li{
+
+    list-style: none;
+
+}
+
+.nav-links a{
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    transition: .3s;
+
+}
+
+.nav-links a:hover{
+
+    color: #DB4444;
+
+}
+
+.nav-links .active{
+
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+
+}
+
+
+
+/* ==========================================
+            RIGHT SIDE
+========================================== */
+
+.nav-right{
+
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+}
+
+
+
+/* ==========================================
+            SEARCH BOX
+========================================== */
+
+.search-box{
+
+    width: 250px;
+    height: 38px;
+
+    background: #F5F5F5;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 15px;
+
+    border-radius: 4px;
+
+}
+
+.search-box input{
+
+    width: 100%;
+
+    background: transparent;
+
+    font-size: 14px;
+
+}
+
+.search-box button{
+
+    color: #000;
+
+}
+
+.search-box i{
+
+    font-size: 18px;
+
+}
+
+
+
+/* ==========================================
+                NAV ICONS
+========================================== */
+/* ==========================================
+                NAV ICONS
+========================================== */
+
+.nav-icons{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+/* Only wishlist and cart icons */
+
+.nav-icons > a{
+
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.nav-icons > a i{
+
+    font-size: 22px;
+
+    transition: .3s;
+
+}
+
+.nav-icons > a:hover i{
+
+    color: #DB4444;
+
+}
+/* ==========================================
+            ACCOUNT DROPDOWN
+========================================== */
+
+.account-menu{
+
+    position: relative;
+
+}
+
+.account-icon{
+
+    width: 34px;
+    height: 34px;
+
+    background: #DB4444;
+    color: #fff;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+.account-dropdown{
+
+    position: absolute;
+
+    top: 45px;
+    right: 0;
+
+    width: 240px;
+
+    background: rgba(40,40,40,.92);
+
+    backdrop-filter: blur(20px);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(10px);
+
+    transition: .3s;
+
+    z-index: 9999;
+
+}
+.account-dropdown.active{
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(0);
+
+}
+
+.account-dropdown a{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 12px 18px;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+}
+
+.account-dropdown a:hover{
+
+    background: rgba(255,255,255,.1);
+
+}
+
+.account-dropdown a i{
+
+    width: 18px;
+
+    font-size: 15px;
+
+    text-align: center;
+
+    color: #fff;
+
+}
+
+.account-dropdown span{
+
+    white-space: nowrap;
+
+}

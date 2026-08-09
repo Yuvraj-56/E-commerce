@@ -1,0 +1,102 @@
+/* ==========================================
+            TABLETS
+========================================== */
+
+@media (max-width:992px){
+
+    .hero-container,
+    .services-container{
+
+        flex-direction: column;
+
+    }
+
+    .product-container,
+    .product-grid,
+    .category-container{
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+    .arrival-grid{
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .footer-container{
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+}
+
+
+/* ==========================================
+            MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+    .navbar .container{
+
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 20px 0;
+
+    }
+
+    .hero-container{
+
+        flex-direction: column;
+
+    }
+
+    .sidebar{
+
+        display: none;
+
+    }
+
+    .hero-banner{
+
+        height: auto;
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    .banner-content,
+    .banner-image{
+
+        width: 100%;
+
+    }
+
+    .product-container,
+    .product-grid,
+    .category-container{
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .small-arrivals{
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .footer-container{
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

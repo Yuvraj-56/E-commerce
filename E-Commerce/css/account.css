@@ -1,0 +1,207 @@
+/* ==========================================
+            MY ACCOUNT PAGE
+========================================== */
+
+.account-page{
+    padding: 80px 0;
+    background: #fff;
+}
+
+.account-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.breadcrumb{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #777;
+}
+
+.breadcrumb a{
+    color: #777;
+}
+
+.welcome-text{
+    font-size: 14px;
+}
+
+.welcome-text span{
+    color: #DB4444;
+}
+
+
+/* ==========================================
+            MAIN LAYOUT
+========================================== */
+
+.account-wrapper{
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+
+/* ==========================================
+            SIDEBAR
+========================================== */
+
+.account-sidebar{
+    width: 240px;
+}
+
+.sidebar-box{
+    margin-bottom: 35px;
+}
+
+.sidebar-box h4{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.sidebar-box ul{
+    padding-left: 20px;
+}
+
+.sidebar-box ul li{
+    margin-bottom: 14px;
+}
+
+.sidebar-box ul li a{
+    color: #777;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.sidebar-box ul li.active a,
+.sidebar-box ul li a:hover{
+    color: #DB4444;
+}
+
+
+/* ==========================================
+            PROFILE CARD
+========================================== */
+
+.profile-card{
+    flex: 1;
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,.06);
+    border-radius: 4px;
+}
+
+.profile-card h3{
+    color: #DB4444;
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+
+/* ==========================================
+            FORM
+========================================== */
+
+.form-row{
+    display: flex;
+    gap: 40px;
+    margin-bottom: 25px;
+}
+
+.form-group{
+    flex: 1;
+}
+
+.form-group label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.form-group input{
+    width: 100%;
+    height: 50px;
+    background: #F5F5F5;
+    border: none;
+    padding: 0 18px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+.form-group input:focus{
+    outline: 1px solid #DB4444;
+}
+
+
+/* ==========================================
+            PASSWORD
+========================================== */
+
+.password-section{
+    margin-top: 10px;
+}
+
+.password-section label{
+    display: block;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.password-section input{
+    width: 100%;
+    height: 50px;
+    background: #F5F5F5;
+    border: none;
+    padding: 0 18px;
+    margin-bottom: 18px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.password-section input:focus{
+    outline: 1px solid #DB4444;
+}
+
+
+/* ==========================================
+            BUTTONS
+========================================== */
+
+.profile-buttons{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.cancel-btn{
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.save-btn{
+    width: 210px;
+    height: 56px;
+    background: #DB4444;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.save-btn:hover{
+    background: #c83737;
+}

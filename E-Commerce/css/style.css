@@ -1,0 +1,211 @@
+/* ==========================================
+            GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* ==========================================
+            CSS RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ==========================================
+            BODY
+========================================== */
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#ffffff;
+    color:#000;
+}
+
+
+/* ==========================================
+            LINKS
+========================================== */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+/* ==========================================
+            LIST
+========================================== */
+
+ul{
+    list-style:none;
+}
+
+
+/* ==========================================
+            IMAGES
+========================================== */
+
+img{
+    width:100%;
+    display:block;
+}
+
+
+/* ==========================================
+            BUTTON
+========================================== */
+
+button{
+    border:none;
+    background:none;
+    cursor:pointer;
+}
+
+
+/* ==========================================
+            INPUT
+========================================== */
+
+input{
+    border:none;
+    outline:none;
+}
+
+
+/* ==========================================
+            CONTAINER
+========================================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1170px;
+
+    margin:auto;
+
+}
+
+
+/* ==========================================
+        COMMON SECTION PADDING
+========================================== */
+
+section{
+
+    padding:70px 0;
+
+}
+
+
+/* ==========================================
+        COMMON HEADING
+========================================== */
+
+.section-heading{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    margin-bottom:50px;
+
+}
+
+
+/* ==========================================
+        LEFT HEADING
+========================================== */
+
+.heading-left h2{
+
+    font-size:36px;
+
+    font-weight:600;
+
+    margin-top:20px;
+
+}
+
+
+/* ==========================================
+        RED TITLE
+========================================== */
+
+.section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+.red-box{
+
+    width:20px;
+
+    height:40px;
+
+    background:#DB4444;
+
+    border-radius:4px;
+
+}
+
+
+.section-title p{
+
+    color:#DB4444;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+
+/* ==========================================
+        BUTTON
+========================================== */
+
+.view-btn{
+
+    text-align:center;
+
+    margin-top:60px;
+
+}
+
+
+.view-btn a{
+
+    display:inline-block;
+
+    background:#DB4444;
+
+    color:#fff;
+
+    padding:16px 48px;
+
+    border-radius:4px;
+
+    transition:.3s;
+
+}
+
+
+.view-btn a:hover{
+
+    background:#c53030;
+
+}

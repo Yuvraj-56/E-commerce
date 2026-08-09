@@ -1,0 +1,394 @@
+/* ==========================================
+                SIGNUP SECTION
+========================================== */
+
+.signup{
+
+    padding: 60px 0 80px;
+
+}
+
+.signup-container{
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 80px;
+
+}
+
+.signup-image{
+
+    flex: 1.2;
+
+}
+
+.signup-image img{
+
+    width: 100%;
+
+    display: block;
+
+}
+
+.signup-content{
+
+    flex: 0.8;
+
+    max-width: 380px;
+
+}
+
+.signup-content h2{
+
+    font-size: 36px;
+
+    font-weight: 500;
+
+    margin-bottom: 15px;
+
+}
+
+.signup-content p{
+
+    font-size: 16px;
+
+    color: #555;
+
+    margin-bottom: 35px;
+
+}
+
+/* ==========================================
+                FORM
+========================================== */
+
+.signup-form{
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.input-group{
+
+    margin-bottom: 30px;
+
+}
+
+.input-group input{
+
+    width: 100%;
+
+    border: none;
+
+    border-bottom: 1px solid #ccc;
+
+    padding: 12px 0;
+
+    font-size: 16px;
+
+    outline: none;
+
+    background: transparent;
+
+}
+
+.input-group input::placeholder{
+
+    color: #888;
+
+}
+
+/* ==========================================
+            CREATE ACCOUNT BUTTON
+========================================== */
+
+.create-account-btn{
+
+    width: 100%;
+
+    height: 56px;
+
+    background: #DB4444;
+
+    color: #fff;
+
+    border: none;
+
+    border-radius: 4px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+
+    transition: .3s;
+
+}
+
+.create-account-btn:hover{
+
+    background: #c13232;
+
+}
+
+/* ==========================================
+            GOOGLE BUTTON
+========================================== */
+
+.google-btn{
+
+    margin-top: 18px;
+
+    width: 100%;
+
+    height: 56px;
+
+    background: #fff;
+
+    border: 1px solid #d9d9d9;
+
+    border-radius: 4px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+.google-btn img{
+
+    width: 20px;
+
+    height: 20px;
+
+}
+
+/* ==========================================
+                LOGIN LINK
+========================================== */
+
+.login-text{
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+.login-text p{
+
+    color: #555;
+
+    font-size: 16px;
+
+}
+
+.login-text a{
+
+    color: #000;
+
+    font-weight: 500;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #000;
+
+    padding-bottom: 2px;
+
+}
+
+.login-text a:hover{
+
+    color: #DB4444;
+
+}
+/* ==========================================
+                LOGIN SECTION
+========================================== */
+
+.login{
+
+    padding: 60px 0 80px;
+
+}
+
+.login-container{
+
+    max-width: 1300px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 80px;
+
+}
+
+.login-image{
+
+    flex: 1.2;
+
+}
+
+.login-image img{
+
+    width: 100%;
+
+    display: block;
+
+}
+
+.login-content{
+
+    flex: 0.8;
+
+    max-width: 380px;
+
+}
+
+.login-content h2{
+
+    font-size: 36px;
+
+    font-weight: 500;
+
+    margin-bottom: 15px;
+
+    color: #000;
+
+}
+
+.login-content p{
+
+    font-size: 16px;
+
+    color: #555;
+
+    margin-bottom: 35px;
+
+}
+
+/* ==========================================
+                LOGIN FORM
+========================================== */
+
+.login-form{
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.login-form .input-group{
+
+    margin-bottom: 30px;
+
+}
+
+.login-form .input-group input{
+
+    width: 100%;
+
+    border: none;
+
+    border-bottom: 1px solid #ccc;
+
+    padding: 12px 0;
+
+    font-size: 16px;
+
+    outline: none;
+
+    background: transparent;
+
+}
+
+.login-form .input-group input::placeholder{
+
+    color: #888;
+
+}
+
+/* ==========================================
+                LOGIN BUTTONS
+========================================== */
+
+.login-buttons{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 20px;
+
+}
+
+.login-btn{
+
+    background: #DB4444;
+
+    color: #fff;
+
+    border: none;
+
+    border-radius: 4px;
+
+    padding: 16px 48px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.login-btn:hover{
+
+    background: #c13232;
+
+}
+
+.forgot-password{
+
+    color: #DB4444;
+
+    font-size: 15px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+}
+
+.forgot-password:hover{
+
+    text-decoration: underline;
+
+}
